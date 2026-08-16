@@ -207,4 +207,7 @@ def basic_calculator(a, b, operation):
         return "Error: Invalid operation"
 
 
-print('Exercise 9 Result:', basic_calculator(10, 5, "subtract"))
+print('Exercise 9 subtract Result:', basic_calculator(10, 5, "subtract"))
+print('Exercise 9 add Result:', basic_calculator(10, 5, "add"))
+print('Exercise 9 multiply Result:', basic_calculator(10, 5, "multiply"))
+print('Exercise 9 divide Result:', basic_calculator(10, 5, "divide"))
